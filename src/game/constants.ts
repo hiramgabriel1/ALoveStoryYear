@@ -1,0 +1,10 @@
+export const BASE_TILE = 16;
+export const TILE = 32;
+export const TILE_SCALE = 2;
+export const WORLD_COLS = 30;
+export const WORLD_ROWS = 16;
+export const WORLD_W = WORLD_COLS * TILE;
+export const WORLD_H = WORLD_ROWS * TILE;
+export const VIEW_W = 960;
+export const VIEW_H = 540;
+export const WORLD_Y = Math.round((VIEW_H - WORLD_H) / 2);
