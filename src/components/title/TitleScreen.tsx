@@ -87,7 +87,7 @@ export function TitleScreen() {
           </h1>
 
           <p className="title-lead">
-            Dos personas, un Office Depot y un montón de recuerdos que merecían su propio
+            Dos personas, un sueño y un montón de recuerdos que merecían su propio
             videojuego.
           </p>
 
